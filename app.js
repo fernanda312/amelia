@@ -68,7 +68,7 @@ function produto(id){
  +'<button class="btn" style="width:100%" onclick="comprar(\''+p.id+'\')">Adicionar à encomenda</button>'
  +'<a class="btn ghost" style="width:100%;margin-top:10px" href="#chat">Falar no chat</a>'
  +'<div class="det"><div><b>Material e cuidado</b>'+esc(p.mat)+'</div>'
- +'<div><b>Entrega</b>2 a 5 dias úteis. Gratuita em encomendas acima de 15.000 MT.</div>'
+ +'<div><b>Entrega</b>2 a 5 dias úteis. Gratuita em encomendas acima de 6.000 MT.</div>'
  +'<div><b>Pagamento</b>M-Pesa ou e-Mola na confirmação da encomenda. Sem cobrança antes da confirmação.</div>'
  +'<div><b>Trocas</b>Troca imediata e gratuita por outro tamanho ou peça, conforme disponibilidade.</div></div>'
  +'</div></div>'
@@ -151,7 +151,7 @@ function legal(tipo){
  let priv=tipo==='privacidade';
  app.innerHTML='<div class="page"><h1>'+(priv?'Privacidade':'Termos')+'</h1><div class="legal" style="margin-top:36px">'
  +(priv?'<p>A AMÉLIA recolhe apenas os dados necessários para criar a sua conta, processar encomendas, entregar peças e responder no chat: nome, e-mail, telefone e endereço de entrega.</p><p>Os dados ficam guardados de forma segura e nunca são vendidos a terceiros. O pagamento por M-Pesa ou e-Mola é confirmado consigo antes de qualquer cobrança; não guardamos PINs.</p><p>Pode pedir acesso, correção ou eliminação dos seus dados a qualquer momento através do chat da loja.</p>'
- :'<p>Ao encomendar na AMÉLIA, a encomenda fica registada como pendente até à confirmação do pagamento por M-Pesa ou e-Mola. Nenhuma cobrança é feita antes dessa confirmação.</p><p>Entrega em 2 a 5 dias úteis, gratuita em encomendas acima de 15.000 MT. Trocas de tamanho gratuitas conforme disponibilidade, com a peça sem uso e com etiquetas.</p><p>Os preços são apresentados em meticais (MT) e incluem impostos aplicáveis. Peças em saldos têm desconto já aplicado no preço mostrado.</p>')
+ :'<p>Ao encomendar na AMÉLIA, a encomenda fica registada como pendente até à confirmação do pagamento por M-Pesa ou e-Mola. Nenhuma cobrança é feita antes dessa confirmação.</p><p>Entrega em 2 a 5 dias úteis, gratuita em encomendas acima de 6.000 MT. Trocas de tamanho gratuitas conforme disponibilidade, com a peça sem uso e com etiquetas.</p><p>Os preços são apresentados em meticais (MT) e incluem impostos aplicáveis. Peças em saldos têm desconto já aplicado no preço mostrado.</p>')
  +'</div></div>';
 }
 function render(){
